@@ -2,6 +2,7 @@ import { useEffect } from "react"
 import { useParams } from "react-router-dom"
 import { useState } from "react"
 import '../styles/types.scss'
+
 export default function Pokemon(){
 
     const {pokemon} = useParams()

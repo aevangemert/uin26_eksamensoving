@@ -1,4 +1,4 @@
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 import { useOutletContext } from "react-router-dom"
 export default function SearchResults(){
     //I dette komponentet skal dere lagre verdiene som kommer fra søk og vise dem på siden. 

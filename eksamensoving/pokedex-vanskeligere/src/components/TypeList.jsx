@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import "../styles/type.scss"
+import "../styles/types.scss"
 export default function TypeList({types}){
 
     //Her skal dere lage et ekstra koponent for hver type, og så mappe over types her og sende inn dataen som props til den komponenten. Det vil gjøre det mye enklere å style og holde koden ryddig.
@@ -12,7 +12,7 @@ export default function TypeList({types}){
         <section className="flex">
             <h2>Types</h2>
             {typesToUse?.map((type) => (
-            <article className={`type-${type.name} type-card`}>
+            <article key={type.name} className={`type-${type.name} type-card`}>
                 <Link to={`/types/${type.name}`} className="type-link">
                 {/*Gjør om til en kompnent*/} 
                 <p>{type.name}</p>
